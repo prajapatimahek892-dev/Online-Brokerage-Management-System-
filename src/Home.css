@@ -1,0 +1,241 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+.homepage {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Hero Section */
+.home-hero {
+    position: relative;
+    height: 90vh;
+    background: url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 65px;
+    /* Push hero below navbar */
+}
+
+
+.overlay {
+    background: rgba(0, 0, 0, 0.5);
+    /* Dark overlay */
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.overlay p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.overlay button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    background: #ff6b35;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.overlay button:hover {
+    background: #e85c2b;
+}
+
+/* Features Section */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.feature {
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+}
+
+/* CTA Section */
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+    background: #ff6b35;
+    color: white;
+}
+
+.cta h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.cta button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    background: white;
+    color: #ff6b35;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta button:hover {
+    background: #f1f1f1;
+}
+
+/* Navbar */
+/* .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+} */
+
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ff6b35;
+} */
+
+/* Default hamburger hidden */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: white;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: -100%;
+    height: 100vh;
+    width: 200px;
+    background: rgba(0, 0, 0, 0.9);
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    padding-top: 40px;
+    transition: right 0.3s ease-in-out;
+  }
+
+  .nav-links.active {
+    right: 0; /* Slide in */
+  }
+
+  .nav-links li a {
+    font-size: 1.2rem;
+  }
+
+  .hamburger {
+    display: block; /* Show hamburger */
+  }
+}
+
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #ccc;
+    padding: 50px 10% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+.footer-about p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin: 8px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ff6b35;
+}
+
+.footer-contact p {
+    font-size: 0.95rem;
+    margin: 6px 0;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    font-size: 0.85rem;
+    color: #aaa;
+}
